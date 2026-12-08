@@ -308,6 +308,7 @@ EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-api-jp.hatenablog.macke
 | `type`       | *string* | 固定文字列 `"query"`      |
 | `query`      | *string* | PromQL 形式のクエリ            |
 | `legend`     | *string* | クエリの凡例。`{{ }}` で囲んだ箇所にラベルのキーを指定することで、ラベルの値に展開できます。例: `{ http.method: "GET" }` というラベルがあるとき、`legend` に `method: {{http.method}}` を指定すると、`method: GET` と展開されます。|
+| `isStacked`  | *boolean* | [optional] グラフが積み重ねグラフ / 線グラフのどちらか。`true` の場合、積み重ねグラフになります。省略した場合は `false` として扱われます。 |
 
 これらに加えて、ダッシュボード取得時に関連するロール・サービス・グラフ定義が削除されていた場合、次の結果が返却されることがあります。
 
