@@ -119,3 +119,4 @@ https://mackerel.io/ja/blog/entry/using-open-telemetry-labeled-metrics-with-mack
 ## 制限事項
 
 - 1リクエストあたりの総ラベル数（メトリック数 * ラベル数）が30万を超える場合、そのリクエストは拒否され、gRPC のステータスコード `RESOURCE_EXHAUSTED` が返されます。拒否されたリクエストに含まれるメトリックは保存されず、再送しても受け付けられません。この制限に抵触する場合は、ラベル数を減らすか、OpenTelemetry Collector をお使いであれば Batch Processor の `send_batch_max_size` やエクスポーターの `sending_queue` の設定でリクエストを分割するなどして、制限内に収まるようにしてください。
+- 1リクエストの処理時間が10秒を超えた場合、そのリクエストは打ち切られ、gRPC のステータスコード `DEADLINE_EXCEEDED` が返されます。このエラーは再送可能なため、時間をおいて再送してください。繰り返し発生する場合は、ラベル数を減らすか、リクエストを分割するなどして、1リクエストあたりのデータ量を減らしてください。
