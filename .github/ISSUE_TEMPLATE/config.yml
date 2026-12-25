@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Contact support
+    url: https://ja.mackerel.io/contact
+    about: For questions or problems about your own usage of Mackerel

@@ -2,6 +2,10 @@
 
 Source markdown files of Mackerel documentation hosted on https://mackerel.io
 
+## Feedback
+
+If you find an error in the documentation or have a suggestion, please open an [issue](https://github.com/mackerelio/documents/issues).
+
 ## LICENSE
 
 Copyright 2019 Hatena Co., Ltd. All Rights Reserved.
