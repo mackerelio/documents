@@ -2,7 +2,6 @@
 Title: cronなどのバッチジョブを監視する
 Date: 2019-01-16T02:38:48+09:00
 URL: https://mackerel.io/ja/docs/entry/howto/mkr/wrap
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/10257846132706042215
 ---
 
 cronなどで定期実行されるバッチジョブの監視は、`mkr wrap` で行えます。

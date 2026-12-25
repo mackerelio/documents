@@ -2,7 +2,6 @@
 Title: checkersを利用してチェックプラグインを作成する
 Date: 2016-04-18T16:11:06+09:00
 URL: https://mackerel.io/ja/docs/entry/advanced/checkers
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/10328537792371624855
 ---
 
 公式のチェックプラグインは、[github.com/mackerelio/checkers](https://github.com/mackerelio/checkers) というユーティリティライブラリを利用して作成されています。また、コマンドライン引数のパースに [github.com/jessevdk/go-flags](https://github.com/jessevdk/go-flags) を統一的に利用しています。

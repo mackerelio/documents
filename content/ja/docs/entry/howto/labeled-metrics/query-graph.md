@@ -2,7 +2,6 @@
 Title: クエリグラフを利用する
 Date: 2024-02-02T16:07:16+09:00
 URL: https://mackerel.io/ja/docs/entry/howto/labeled-metrics/query-graph
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/6801883189090642520
 ---
 
 クエリグラフは、Mackerel に投稿されたラベル付きメトリックを PromQL クエリ言語を用いてグラフに表示する機能です。

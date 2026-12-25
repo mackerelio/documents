@@ -2,7 +2,6 @@
 Title: Twilio にアラートを通知する
 Date: 2016-10-11T12:18:53+09:00
 URL: https://mackerel.io/ja/docs/entry/howto/alerts/twilio
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/10328749687188878378
 ---
 
 [Twilio](https://www.twilio.com/) は、API 経由で電話や SMS の発信を行えるサービスです。

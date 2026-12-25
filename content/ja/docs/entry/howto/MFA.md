@@ -2,7 +2,6 @@
 Title: 2段階認証を利用する
 Date: 2016-08-03T10:42:17+09:00
 URL: https://mackerel.io/ja/docs/entry/howto/MFA
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/10328749687177179436
 ---
 
 <h2 id="about-mfa">2段階認証とは</h2>

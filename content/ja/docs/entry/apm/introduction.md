@@ -2,7 +2,6 @@
 Title: APM（Application Performance Monitoring）の基本とMackerel APMで得られる価値
 Date: 2026-03-09T19:29:50+09:00
 URL: https://mackerel.io/ja/docs/entry/apm/introduction
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/17179246901348023848
 ---
 
 APM（Application Performance Monitoring）の基本的な概念と、Mackerel APMを導入することで得られる価値について説明します。

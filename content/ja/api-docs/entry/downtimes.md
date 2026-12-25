@@ -2,7 +2,6 @@
 Title: ダウンタイム
 Date: 2019-07-08T13:00:00+09:00
 URL: https://mackerel.io/ja/api-docs/entry/downtimes
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-api-jp.hatenablog.mackerel.io/atom/entry/26006613426005209
 ---
 
 <ul class="internal-nav">

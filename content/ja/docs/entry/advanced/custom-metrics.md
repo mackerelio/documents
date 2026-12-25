@@ -2,7 +2,6 @@
 Title: ホストのカスタムメトリックを投稿する
 Date: 2014-04-30T19:37:29+09:00
 URL: https://mackerel.io/ja/docs/entry/advanced/custom-metrics
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/12921228815722995191
 ---
 
 ホストごとのメトリックには「loadavg5」や「cpu.user」などエージェントが自動で投稿するメトリックに加えて、任意の値（カスタムメトリック）を定期的にエージェントから投稿できます。

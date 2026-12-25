@@ -2,7 +2,6 @@
 Title: go-mackerel-pluginを利用してカスタムメトリックプラグインを作成する
 Date: 2017-10-16T17:38:52+09:00
 URL: https://mackerel.io/ja/docs/entry/advanced/go-mackerel-plugin
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/8599973812308530764
 ---
 
 公式プラグインでも利用しているGo言語でのカスタムメトリックプラグイン作成用のライブラリである、[github.com/mackerelio/go-mackerel-plugin](https://github.com/mackerelio/go-mackerel-plugin) を利用したプラグインの開発方法を説明します。

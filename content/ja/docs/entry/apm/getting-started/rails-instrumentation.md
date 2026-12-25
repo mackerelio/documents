@@ -2,7 +2,6 @@
 Title: Mackerel APM導入ガイド ― Ruby on Rails における OpenTelemetry 計装
 Date: 2026-09-11T11:02:29+09:00
 URL: https://mackerel.io/ja/docs/entry/apm/getting-started/rails-instrumentation
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/14945776032076293649
 ---
 
 Ruby on Railsでは、ゼロコード計装（コード変更不要の方式）は提供されていませんが、イニシャライザーに数行のコードを追加するだけでトレースの収集を始められます。`opentelemetry-instrumentation-all` メタパッケージを使えば、Rails本体、ActiveRecord、ActiveJob、Net::HTTPなど主要なコンポーネントの計装が一括で有効になります。

@@ -2,7 +2,6 @@
 Title: Capistrano 2.x と連携する
 Date: 2014-04-30T18:47:53+09:00
 URL: https://mackerel.io/ja/docs/entry/advanced/capistrano-2.x
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/12921228815722993191
 ---
 
 Mackerelに登録しているホストの情報を、[Capistrano 2.x][cap2]のデプロイ対象ホスト群として利用するサンプルです。

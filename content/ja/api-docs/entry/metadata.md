@@ -2,7 +2,6 @@
 Title: メタデータ
 Date: 2016-09-29T11:39:53+09:00
 URL: https://mackerel.io/ja/api-docs/entry/metadata
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-api-jp.hatenablog.mackerel.io/atom/entry/10328749687186828710
 ---
 
 <ul class="internal-nav">

@@ -2,7 +2,6 @@
 Title: AWSインテグレーション
 Date: 2020-05-29T16:00:00+09:00
 URL: https://mackerel.io/ja/api-docs/entry/aws-integration
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-api-jp.hatenablog.mackerel.io/atom/entry/26006613578997368
 CustomPath: aws-integration
 ---
 

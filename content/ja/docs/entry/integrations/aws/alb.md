@@ -2,7 +2,6 @@
 Title: AWSインテグレーション - ALB
 Date: 2016-12-28T12:06:02+09:00
 URL: https://mackerel.io/ja/docs/entry/integrations/aws/alb
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/10328749687201704692
 ---
 
 MackerelはAWSインテグレーションにて<a href="https://aws.amazon.com/elasticloadbalancing/" target="_blank">Elastic Load Balancing</a>の各ロードバランサのメトリック取得や監視に対応しています。このページではそのうちApplication Load Balancer(以下ALB)についての詳細です。

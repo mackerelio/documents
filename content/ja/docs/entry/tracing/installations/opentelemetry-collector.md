@@ -2,7 +2,6 @@
 Title: トレース - OpenTelemetry Collector を導入する
 Date: 2025-03-13T16:39:06+09:00
 URL: https://mackerel.io/ja/docs/entry/tracing/installations/opentelemetry-collector
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/6802418398333960610
 ---
 
 Mackerelトレーシング機能はOpenTelemetryの仕組み (計装)を利用してデータを送信します。

@@ -2,7 +2,6 @@
 Title: Mackerel APM導入ガイド ― 逆引きリファレンス
 Date: 2026-09-11T11:02:49+09:00
 URL: https://mackerel.io/ja/docs/entry/apm/getting-started/reverse-index
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/14945776032076293750
 ---
 
 「こういうことをしたい」という目的から、該当するセクションを引くためのリファレンスです。

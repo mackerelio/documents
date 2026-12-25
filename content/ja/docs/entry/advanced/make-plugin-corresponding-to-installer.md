@@ -2,7 +2,6 @@
 Title: mkr plugin installに対応したプラグインを作成する
 Date: 2017-10-25T15:13:16+09:00
 URL: https://mackerel.io/ja/docs/entry/advanced/make-plugin-corresponding-to-installer
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/8599973812311199209
 ---
 
 Mackerelのプラグインを作った際に、プラグインインストーラの仕様に対応しておくと、`mkr plugin install`コマンドを利用して簡単にプラグインをインストール出来るようになります。このドキュメントではその対応方法や、作成したプラグインを公式レジストリに登録する方法について説明します。

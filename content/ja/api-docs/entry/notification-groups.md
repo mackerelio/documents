@@ -2,7 +2,6 @@
 Title: 通知グループ
 Date: 2017-10-02T16:07:18+09:00
 URL: https://mackerel.io/ja/api-docs/entry/notification-groups
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-api-jp.hatenablog.mackerel.io/atom/entry/8599973812303795755
 ---
 
 <ul class="internal-nav">

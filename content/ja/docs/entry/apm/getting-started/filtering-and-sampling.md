@@ -2,7 +2,6 @@
 Title: Mackerel APM導入ガイド ― フィルタリングとサンプリングによるデータ量・コストの最適化
 Date: 2026-09-11T11:01:39+09:00
 URL: https://mackerel.io/ja/docs/entry/apm/getting-started/filtering-and-sampling
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/14945776032076293402
 ---
 
 APMは強力な可視化ツールですが、すべてのトレースを記録し続けるとデータ量とコストが膨らみます。「検証段階ではよかったが、本番のトラフィック量で全データを送ったらコストが跳ね上がりそう」「ヘルスチェックのような価値の低いトレースまで記録されていて、ノイズが多い」と感じることもあるでしょう。[コスト・データ量の見極め](./cost-estimation)でコスト感を掴んだ方なら、こうした懸念を感じているかもしれません。

@@ -2,7 +2,6 @@
 Title: トレース - Mackerelトレーシング機能概要
 Date: 2025-03-13T15:56:19+09:00
 URL: https://mackerel.io/ja/docs/entry/tracing/guide/overview
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/6802418398333958374
 ---
 
 このページではMackerelトレーシング機能を使い始めるために必要な情報を紹介します。

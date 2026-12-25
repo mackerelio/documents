@@ -2,7 +2,6 @@
 Title: AWSインテグレーション - NLB
 Date: 2017-10-13T18:10:21+09:00
 URL: https://mackerel.io/ja/docs/entry/integrations/aws/nlb
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/8599973812307563059
 ---
 
 MackerelはAWSインテグレーションにて<a href="https://aws.amazon.com/elasticloadbalancing/" target="_blank">Elastic Load Balancing</a>の各ロードバランサのメトリック取得や監視に対応しています。このページではそのうちNetwork Load Balancer(以下NLB)についての詳細です。

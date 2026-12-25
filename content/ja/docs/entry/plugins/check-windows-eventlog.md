@@ -2,7 +2,6 @@
 Title: チェックプラグイン - check-windows-eventlog
 Date: 2022-12-15T17:45:43+09:00
 URL: https://mackerel.io/ja/docs/entry/plugins/check-windows-eventlog
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/4207112889945338732
 ---
 
 check-windows-eventlog は Windows イベントログの監視を行うプラグインです。指定したパターンに一致するイベントを検出した場合にアラートを発生させます。

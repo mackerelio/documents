@@ -2,7 +2,6 @@
 Title: CLIツール mkr を使う
 Date: 2015-06-19T12:03:19+09:00
 URL: https://mackerel.io/ja/docs/entry/advanced/cli
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/8454420450097006151
 ---
 
 CLIツールmkrを利用することで、ホストのステータスをまとめて変更するような操作や、手順をスクリプトに組込み自動化することができるようになります。

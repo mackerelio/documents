@@ -2,7 +2,6 @@
 Title: Mackerel APM導入ガイド ― Node.js におけるゼロコード計装
 Date: 2026-09-11T11:01:58+09:00
 URL: https://mackerel.io/ja/docs/entry/apm/getting-started/nodejs-zero-code-instrumentation
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/14945776032076293472
 ---
 
 Node.jsでは、`@opentelemetry/auto-instrumentations-node` パッケージを `--require` オプションで読み込ませるだけで、アプリケーションコードを変更せずにトレースの収集を始められます。Express、Fastify、Koa、http/https、pg、mysql、mongodbなど主要なフレームワーク・ライブラリが自動的に計装されます。

@@ -2,7 +2,6 @@
 Title: Mackerel APM導入ガイド ― Java Agent によるゼロコード計装
 Date: 2026-09-11T11:02:08+09:00
 URL: https://mackerel.io/ja/docs/entry/apm/getting-started/java-agent-instrumentation
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/14945776032076293525
 ---
 
 OpenTelemetry Java Agentは、JVMの `-javaagent` オプションを使ってアプリケーションコードを一切変更せずにトレースを収集できるゼロコード計装の方法です。Spring Framework、JDBC、Servlet、gRPCなど150以上のライブラリに対応しており、Javaアプリケーションの計装としては最も手軽に始められます。

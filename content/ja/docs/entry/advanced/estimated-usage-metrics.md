@@ -2,7 +2,6 @@
 Title: 概算使用量メトリック
 Date: 2026-03-01T00:00:00+09:00
 URL: https://mackerel.io/ja/docs/entry/advanced/estimated-usage-metrics
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/17179246901360112432
 ---
 
 概算使用量メトリックは、Mackerelに投稿されたテレメトリーの量を計測し、[ラベル付きメトリック](https://mackerel.io/ja/docs/entry/glossary#ラベル付きメトリック)としてシステムが自動的に記録するメトリックです。

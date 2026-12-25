@@ -2,7 +2,6 @@
 Title: Markdownウィジェットを利用する
 Date: 2018-10-31T15:18:50+09:00
 URL: https://mackerel.io/ja/docs/entry/howto/dashboard/markdown
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/10257846132662339724
 ---
 
 # Markdownウィジェットを利用する

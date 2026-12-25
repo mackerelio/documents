@@ -2,7 +2,6 @@
 Title: CentOS / Red Hat Enterprise Linux派生OSにインストールする
 Date: 2014-10-28T17:08:02+09:00
 URL: https://mackerel.io/ja/docs/entry/howto/install-agent/rpm
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/8454420450070885613
 ---
 
 <a href="#kcps">KCPS版Mackerelをご利用の場合はこちら</a>

@@ -2,7 +2,6 @@
 Title: 概要
 Date: 2014-04-30T15:57:20+09:00
 URL: https://mackerel.io/ja/docs/entry/overview
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/12921228815722985455
 ---
 
 Mackerelはロール（役割）の概念を用いて、ホストの運用・管理を簡単かつ便利に行えるようにするサービスです。あなたが管理するホストでmackerel-agentというプログラムを動かすことで、ウェブ上やAPI経由で複数のホストを管理し、また、さまざまな側面からホストやアプリケーションの状況を可視化できます。

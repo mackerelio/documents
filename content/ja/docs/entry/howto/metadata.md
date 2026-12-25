@@ -2,7 +2,6 @@
 Title: メタデータを利用する
 Date: 2017-02-24T10:43:28+09:00
 URL: https://mackerel.io/ja/docs/entry/howto/metadata
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/10328749687220617062
 ---
 
 <h2 id="metadata">ホストメタデータ</h2>

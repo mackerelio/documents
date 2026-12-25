@@ -2,7 +2,6 @@
 Title: mackerel-agent仕様
 Date: 2014-04-30T18:34:01+09:00
 URL: https://mackerel.io/ja/docs/entry/spec/agent
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/12921228815722992710
 ---
 
 この項では[mackerel-agent](https://mackerel.io/my/instruction-agent)の最新バージョンについて解説します。

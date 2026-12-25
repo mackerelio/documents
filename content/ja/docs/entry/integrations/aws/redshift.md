@@ -2,7 +2,6 @@
 Title: AWSインテグレーション - Redshift
 Date: 2016-12-28T15:43:56+09:00
 URL: https://mackerel.io/ja/docs/entry/integrations/aws/redshift
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/10328749687201742255
 ---
 
 MackerelはAWSインテグレーションにて<a href="https://aws.amazon.com/redshift/" target="_blank">Amazon Redshift</a>のメトリック取得や監視に対応しています。

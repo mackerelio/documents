@@ -2,7 +2,6 @@
 Title: Chatworkにアラートを通知する
 Date: 2014-12-04T14:38:13+09:00
 URL: https://mackerel.io/ja/docs/entry/howto/alerts/chatwork
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/8454420450076028632
 ---
 
 [Chatwork](https://www.chatwork.com/) は、業務の効率化と会社の成長を目的とした、メール・電話・会議に代わるコミュニケーションツールです。

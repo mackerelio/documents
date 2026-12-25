@@ -2,7 +2,6 @@
 Title: サービス、ロールを作成する
 Date: 2014-04-30T16:56:23+09:00
 URL: https://mackerel.io/ja/docs/entry/howto/create-services-and-roles
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/12921228815722988203
 ---
 
 ## サービスを作成する

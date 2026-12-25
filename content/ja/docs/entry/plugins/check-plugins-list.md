@@ -2,7 +2,6 @@
 Title: チェックプラグイン一覧
 Date: 2023-01-13T15:33:28+09:00
 URL: https://mackerel.io/ja/docs/entry/plugins/check-plugins-list
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/4207112889953808147
 ---
 
 チェックプラグインの利用環境ごとの対応一覧です。[チェック監視に公式チェックプラグイン集を使う](https://mackerel.io/ja/docs/entry/howto/mackerel-check-plugins) に記載の手順でプラグインのインストールを行うと、○ の付いているプラグインが利用可能になります。

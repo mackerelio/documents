@@ -2,7 +2,6 @@
 Title: ログ
 Date: 2026-09-17T17:00:46+09:00
 URL: https://mackerel.io/ja/api-docs/entry/logs
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-api-jp.hatenablog.mackerel.io/atom/entry/14945776032078815895
 ---
 
 <ul class="internal-nav">

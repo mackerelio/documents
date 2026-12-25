@@ -2,7 +2,6 @@
 Title: Dockerをモニタリングする
 Date: 2015-09-17T18:19:54+09:00
 URL: https://mackerel.io/ja/docs/entry/advanced/docker
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/6653458415121696517
 ---
 
 Docker( https://www.docker.com/ )をモニタリングする方法を紹介します。

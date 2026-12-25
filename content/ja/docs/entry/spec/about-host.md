@@ -2,7 +2,6 @@
 Title: 「ホスト」とは
 Date: 2020-09-02T12:44:26+09:00
 URL: https://mackerel.io/ja/docs/entry/spec/about-host
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/26006613625779272
 ---
 
 Mackerelでは、「そのシステムを構成する最小単位」をホストとして扱います。1台の物理サーバーであったり、1つの仮想サーバーであったり、ときにはマネージドサービスであることもあります。

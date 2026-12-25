@@ -2,7 +2,6 @@
 Title: チェックプラグイン - check-procs
 Date: 2022-12-16T15:58:07+09:00
 URL: https://mackerel.io/ja/docs/entry/plugins/check-procs
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/4207112889945587655
 ---
 
 check-procs は プロセスの数を監視するチェックプラグインです。指定した条件に一致するプロセス数をカウントし、その数が閾値よりも少ないか多い場合にアラートを発生させます。

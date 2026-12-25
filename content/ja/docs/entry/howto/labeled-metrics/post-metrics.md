@@ -2,7 +2,6 @@
 Title: ラベル付きメトリックを投稿する
 Date: 2024-02-02T16:07:16+09:00
 URL: https://mackerel.io/ja/docs/entry/howto/labeled-metrics/post-metrics
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/6801883189090642476
 ---
 
 ラベル付きメトリックは [OpenTelemetry](https://opentelemetry.io/) の仕様に準拠した機能です。OpenTelemetry のエコシステムを利用してメトリックを Mackerel に投稿することができます。

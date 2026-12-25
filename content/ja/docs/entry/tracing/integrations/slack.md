@@ -2,7 +2,6 @@
 Title: トレース - Slackに通知する
 Date: 2025-03-13T15:54:37+09:00
 URL: https://mackerel.io/ja/docs/entry/tracing/integrations/slack
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/6802418398333961506
 ---
 
 Mackerelに送信したトレースによって課題が発生した際に、Slack へ通知することができます。通知には [Slack の Incoming Webhook](https://docs.slack.dev/messaging/sending-messages-using-incoming-webhooks/) を利用します。

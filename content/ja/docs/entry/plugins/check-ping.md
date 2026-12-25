@@ -2,7 +2,6 @@
 Title: チェックプラグイン - check-ping
 Date: 2025-01-15T18:14:24+09:00
 URL: https://mackerel.io/ja/docs/entry/plugins/check-ping
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/6802418398320323645
 ---
 
 check-ping は ping 応答を監視するプラグインです。

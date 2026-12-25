@@ -2,7 +2,6 @@
 Title: Google Cloudインテグレーション - App Engine
 Date: 2020-09-10T12:00:00+09:00
 URL: https://mackerel.io/ja/docs/entry/integrations/gcp/appengine
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/26006613631816745
 ---
 
 MackerelはGoogle Cloudインテグレーションにて<a href="https://cloud.google.com/appengine" target="_blank">App Engine</a>のメトリック取得や監視に対応しています。

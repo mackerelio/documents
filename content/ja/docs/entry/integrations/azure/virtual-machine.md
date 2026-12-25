@@ -2,7 +2,6 @@
 Title: Azureインテグレーション - Virtual Machines
 Date: 2017-07-12T14:12:35+09:00
 URL: https://mackerel.io/ja/docs/entry/integrations/azure/virtual-machine
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/8599973812278972185
 ---
 
 MackerelはAzureインテグレーションにて<a href="https://azure.microsoft.com/ja-jp/services/virtual-machines/" target="_blank">Virtual Machines</a>のメトリック取得や監視に対応しています。Azureインテグレーションで連携をおこなった場合、課金対象として 1インスタンス = 1スタンダードホスト と換算します。

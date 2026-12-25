@@ -2,7 +2,6 @@
 Title: メトリックプラグイン - mackerel-plugin-nginx
 Date: 2023-08-30T16:25:17+09:00
 URL: https://mackerel.io/ja/docs/entry/plugins/mackerel-plugin-nginx
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/820878482963047227
 ---
 
 mackerel-plugin-nginxは、nginxのstub_statusを元にnginxの状態を可視化するプラグインです。

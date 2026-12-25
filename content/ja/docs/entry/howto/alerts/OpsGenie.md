@@ -2,7 +2,6 @@
 Title: Opsgenieにアラートを通知する
 Date: 2015-07-10T14:15:21+09:00
 URL: https://mackerel.io/ja/docs/entry/howto/alerts/OpsGenie
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/8454420450100794470
 ---
 
 [Opsgenie](https://www.atlassian.com/software/opsgenie)はMackerelのような監視ツールからのアラートを集約し、Opsgenie上に登録した任意の通知ルールに従って様々な通知を送ることが出来るアラート管理サービスです。通知の例として、音声、SMS、email、モバイルへアラート通知を送る事が出来ます。

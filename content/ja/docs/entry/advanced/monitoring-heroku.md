@@ -2,7 +2,6 @@
 Title: HerokuをMackerelで監視する
 Date: 2015-10-22T15:12:51+09:00
 URL: https://mackerel.io/ja/docs/entry/advanced/monitoring-heroku
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/6653458415125235971
 ---
 
 **Herokuでのご利用は公式サポートの対象外です。**

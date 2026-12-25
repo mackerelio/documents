@@ -2,7 +2,6 @@
 Title: サポートされている PromQL の機能
 Date: 2024-06-27T00:00:00+09:00
 URL: https://mackerel.io/ja/docs/entry/howto/labeled-metrics/promql
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/6801883189090642496
 ---
 
 ラベル付きメトリックは、PromQL クエリ言語を用いてグラフに表示できます。Mackerel では、PromQL の以下の機能がサポートされています。

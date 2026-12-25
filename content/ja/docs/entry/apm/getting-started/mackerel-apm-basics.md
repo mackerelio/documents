@@ -2,7 +2,6 @@
 Title: Mackerel APM導入ガイド ― Mackerel APM の基礎理解
 Date: 2026-09-11T10:59:42+09:00
 URL: https://mackerel.io/ja/docs/entry/apm/getting-started/mackerel-apm-basics
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/14945776032076292782
 ---
 
 Webサービスやアプリケーションを運用していると、「なんだか遅い」「エラーが増えた気がする」といった問題に直面することがあります。サーバーのCPUやメモリには余裕があるのに、ユーザーからは「ページの表示が遅い」と報告される。障害が起きたとき、どのサービスのどの処理が原因なのか、特定に何時間もかかってしまう。

@@ -2,7 +2,6 @@
 Title: ロール内異常検知による監視をおこなう
 Date: 2018-05-21T14:23:05+09:00
 URL: https://mackerel.io/ja/docs/entry/howto/anomaly-detection-for-roles
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/17391345971647518265
 ---
 
 「ロール内異常検知」は、特定のロールにおける過去のメトリックの傾向を学習し、新しく投稿されたメトリックが、過去の傾向から外れている場合にアラートを発報する機能です。

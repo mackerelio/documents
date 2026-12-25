@@ -2,7 +2,6 @@
 Title: AWSインテグレーション - Lambda
 Date: 2017-02-24T10:48:27+09:00
 URL: https://mackerel.io/ja/docs/entry/integrations/aws/lambda
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/10328749687220619369
 ---
 
 MackerelはAWSインテグレーションにて<a href="https://aws.amazon.com/lambda/" target="_blank">AWS Lambda</a>のメトリック取得や監視に対応しています。

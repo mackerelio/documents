@@ -2,7 +2,6 @@
 Title: サービス
 Date: 2016-03-18T17:42:15+09:00
 URL: https://mackerel.io/ja/api-docs/entry/services
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-api-jp.hatenablog.mackerel.io/atom/entry/10328537792367516794
 ---
 
 <ul class="internal-nav">

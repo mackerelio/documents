@@ -2,7 +2,6 @@
 Title: Jira Service Managementにアラートを通知する
 Date: 2025-09-30T15:46:12+09:00
 URL: https://mackerel.io/ja/docs/entry/howto/alerts/jira-service-management
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/6802888565263923197
 ---
 
 [Jira Service Management](https://www.atlassian.com/software/jira/service-management)との連携を行う事で、Mackerelで設定した監視ルールに従い発生したアラート通知をJira Service Managementへ送る事が出来ます。具体的にはMackerelでアラートが発生した際に、Jira Service Managementに新たなアラートが作成されます。また、Mackerelでアラートが解決された際にJira Service Managementで作成されたアラートを閉じる仕組みとなっております。

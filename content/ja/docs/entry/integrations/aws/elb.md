@@ -2,7 +2,6 @@
 Title: AWSインテグレーション - CLB (ELB)
 Date: 2016-12-28T11:38:03+09:00
 URL: https://mackerel.io/ja/docs/entry/integrations/aws/elb
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/10328749687201699111
 ---
 
 MackerelはAWSインテグレーションにて<a href="https://aws.amazon.com/elasticloadbalancing/" target="_blank">Elastic Load Balancing</a>の各ロードバランサのメトリック取得や監視に対応しています。このページではそのうちClassic Load Balancer(以下CLB。旧名はElastic Load Balancer(ELB))についての詳細です。

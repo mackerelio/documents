@@ -2,7 +2,6 @@
 Title: エージェントをインストールする
 Date: 2014-04-30T16:10:16+09:00
 URL: https://mackerel.io/ja/docs/entry/howto/install-agent
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/12921228815722986017
 ---
 
 Mackerelにユーザー登録し、オーガニゼーションを作成すると、エージェントをインストールしてホストを登録できるようになります。エージェントのインストール手順については、お使いの OS ごとのヘルプを参照してください。なお、動作をサポートする環境については [対応環境](https://mackerel.io/ja/docs/entry/overview#support-environments) を参照してください。

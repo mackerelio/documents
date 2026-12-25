@@ -2,7 +2,6 @@
 Title: AWSインテグレーション - EC2
 Date: 2016-12-28T10:54:48+09:00
 URL: https://mackerel.io/ja/docs/entry/integrations/aws/ec2
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/10328749687201689861
 ---
 
 MackerelはAWSインテグレーションにて<a href="https://aws.amazon.com/ec2/" target="_blank">Amazon Elastic Compute Cloud (Amazon EC2)</a>のメトリック取得や監視に対応しています。

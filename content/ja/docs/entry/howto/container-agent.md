@@ -2,7 +2,6 @@
 Title: コンテナを監視する
 Date: 2018-09-18T19:19:33+09:00
 URL: https://mackerel.io/ja/docs/entry/howto/container-agent
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/10257846132634273848
 ---
 
 Amazon ECSやKubernetesなど、コンテナオーケストレーションプラットフォームにおけるコンテナの監視にはmackerel-container-agentが利用できます。

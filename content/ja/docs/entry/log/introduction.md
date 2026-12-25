@@ -2,7 +2,6 @@
 Title: Mackerel のログ機能
 Date: 2026-07-15T17:04:31+09:00
 URL: https://mackerel.io/ja/docs/entry/log/introduction
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/14945776032054078437
 ---
 
 **ログ**とは、アプリケーションやミドルウェアが動作中に出力する記録です。エラーの発生、リクエストの処理結果、システムの状態変化などが時系列で記録されており、障害調査やシステムの状況把握に欠かせない情報源です。

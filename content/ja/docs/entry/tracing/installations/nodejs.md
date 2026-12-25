@@ -2,7 +2,6 @@
 Title: Node.jsのアプリケーションからMackerelにトレースを送信する
 Date: 2025-03-13T16:38:05+09:00
 URL: https://mackerel.io/ja/docs/entry/tracing/installations/nodejs
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/6802418398333960594
 ---
 
 このページでは、Node.jsのアプリケーションからトレースをMackerelに送信する方法を解説します。

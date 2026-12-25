@@ -2,7 +2,6 @@
 Title: AWS Fargate, Amazon ECS(awsvpcネットワークモード)にmackerel-container-agentをセットアップする
 Date: 2018-09-21T14:10:12+09:00
 URL: https://mackerel.io/ja/docs/entry/howto/install-agent/container/ecsawsvpc
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/10257846132636162484
 ---
 
 AWS Fargate, Amazon ECS(awsvpcネットワークモード)におけるmackerel-container-agentのセットアップ手順です。

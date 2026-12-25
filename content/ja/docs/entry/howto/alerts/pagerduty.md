@@ -2,7 +2,6 @@
 Title: PagerDutyにアラートを通知する
 Date: 2014-11-25T16:30:01+09:00
 URL: https://mackerel.io/ja/docs/entry/howto/alerts/pagerduty
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/8454420450075241072
 ---
 
 [PagerDuty](http://www.pagerduty.com/)はMackerelのような監視ツールからのアラートを集約し、PagerDuty上に登録した任意の通知ルールに従って様々な通知を送ることが出来るインシデント管理サービスです。通知の例として、音声、SMS、email、プッシュ型のアラート通知ができます。

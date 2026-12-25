@@ -2,7 +2,6 @@
 Title: ログのデータ量とコストを見積もる
 Date: 2026-07-15T17:05:26+09:00
 URL: https://mackerel.io/ja/docs/entry/log/cost-estimation
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/14945776032054079218
 ---
 
 Mackerelのログ機能は気軽に試し始めることができますが、本格的に運用する際にはデータ量とコストの見通しを立てておくことが大切です。このヘルプでは、ログの課金の仕組み、データ量の見積もり方、利用状況の確認方法について説明します。

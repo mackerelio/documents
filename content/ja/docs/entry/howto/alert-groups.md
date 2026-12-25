@@ -2,7 +2,6 @@
 Title: アラートグループでアラートをまとめる
 Date: 2018-06-28T17:11:02+09:00
 URL: https://mackerel.io/ja/docs/entry/howto/alert-groups
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/17391345971658196778
 ---
 
 アラートグループ機能を使うと、特定のロール内で発生するアラートや、同じ監視ルールによるアラートをまとめることができます。

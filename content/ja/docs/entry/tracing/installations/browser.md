@@ -2,7 +2,6 @@
 Title: トレース - ブラウザにOpenTelemetryを導入する
 Date: 2026-03-11T00:00:00+09:00
 URL: https://mackerel.io/ja/docs/entry/tracing/installations/browser
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/17179246901365859462
 ---
 
 MackerelはOpenTelemetryの仕組み（計装）を利用してデータを取得しています。

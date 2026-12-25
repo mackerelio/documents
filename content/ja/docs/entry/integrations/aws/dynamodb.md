@@ -2,7 +2,6 @@
 Title: AWSインテグレーション - DynamoDB
 Date: 2018-09-14T18:44:35+09:00
 URL: https://mackerel.io/ja/docs/entry/integrations/aws/dynamodb
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/10257846132630327670
 ---
 
 MackerelはAWSインテグレーションにて<a href="https://aws.amazon.com/jp/dynamodb/" target="_blank">Amazon DynamoDB</a>のメトリック取得や監視に対応しています。AWSインテグレーションで連携を行なった場合、課金対象として1テーブル = 1マイクロホストと換算します。またそれに加えて、取得されるメトリックの数に応じて、1マイクロホストあたりのメトリック数上限の超過による請求が行われる場合があります。

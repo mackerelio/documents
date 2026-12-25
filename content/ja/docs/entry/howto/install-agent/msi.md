@@ -2,7 +2,6 @@
 Title: Windows Serverにmackerel-agentをインストールする
 Date: 2015-06-19T18:12:46+09:00
 URL: https://mackerel.io/ja/docs/entry/howto/install-agent/msi
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/8454420450098156188
 ---
 
 [KCPS版Mackerelをご利用の場合](#kcps)

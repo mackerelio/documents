@@ -2,7 +2,6 @@
 Title: Capistrano 3.x と連携する
 Date: 2018-04-19T17:20:13+09:00
 URL: https://mackerel.io/ja/docs/entry/advanced/capistrano-3.x
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/17391345971636481568
 ---
 
 Mackerelに登録しているホストの情報を、[Capistrano 3.x][cap3]のデプロイ対象ホスト群として利用するサンプルです。

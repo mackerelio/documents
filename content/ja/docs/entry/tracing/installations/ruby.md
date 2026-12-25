@@ -2,7 +2,6 @@
 Title: RubyのアプリケーションからMackerelにトレースを送信する
 Date: 2025-03-13T16:40:53+09:00
 URL: https://mackerel.io/ja/docs/entry/tracing/installations/ruby
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/6802418398333960676
 ---
 
 このページでは、RubyのアプリケーションからMackerelにトレースを送信する方法を解説します。

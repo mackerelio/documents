@@ -2,7 +2,6 @@
 Title: JavaのアプリケーションからMackerelにトレースを送信する
 Date: 2025-03-13T16:38:43+09:00
 URL: https://mackerel.io/ja/docs/entry/tracing/installations/java
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/17179246901371634721
 ---
 
 このページでは、JavaのアプリケーションからMackerelにトレースを送信する方法を解説します。

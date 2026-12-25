@@ -2,7 +2,6 @@
 Title: AWSインテグレーション - CloudFront
 Date: 2018-10-04T18:00:00+09:00
 URL: https://mackerel.io/ja/docs/entry/integrations/aws/cloudfront
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/10257846132646137877
 ---
 
 MackerelはAWSインテグレーションにて<a href="https://aws.amazon.com/jp/cloudfront/" target="_blank">Amazon CloudFront</a>のメトリック取得や監視に対応しています。AWSインテグレーションで連携を行なった場合、課金対象として1ディストリビューション = 1マイクロホストと換算します。

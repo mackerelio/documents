@@ -2,7 +2,6 @@
 Title: AWSインテグレーション - API Gateway
 Date: 2018-10-18T18:00:00+09:00
 URL: https://mackerel.io/ja/docs/entry/integrations/aws/apigateway
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/10257846132664955420
 ---
 
 MackerelはAWSインテグレーションにて<a href="https://aws.amazon.com/jp/api-gateway/" target="_blank">Amazon API Gateway</a>のメトリック取得や監視に対応しています。AWSインテグレーションで連携を行なった場合、課金対象として1API = 1マイクロホストと換算します。

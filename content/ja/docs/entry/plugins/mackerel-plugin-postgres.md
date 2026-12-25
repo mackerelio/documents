@@ -2,7 +2,6 @@
 Title: メトリックプラグイン - mackerel-plugin-postgres
 Date: 2023-04-28T11:41:53+09:00
 URL: https://mackerel.io/ja/docs/entry/plugins/mackerel-plugin-postgres
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/4207112889985220876
 ---
 
 mackerel-plugin-postgres は PostgreSQL の統計状態をメトリックとして投稿するプラグインです。監視対象の PostgreSQL のバージョンによっては、実行するユーザに権限を与える必要があります。詳しくは [プラグインの実行に必要なユーザ権限](https://mackerel.io/ja/docs/entry/plugins/mackerel-plugin-postgres#role) を参照してください。

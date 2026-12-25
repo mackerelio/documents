@@ -2,7 +2,6 @@
 Title: Mackerel APM導入ガイド ― OpenTelemetryではじめるアプリケーション可視化
 Date: 2026-09-11T10:58:40+09:00
 URL: https://mackerel.io/ja/docs/entry/apm/getting-started/preface
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/14945776032076292500
 ---
 
 [:contents]

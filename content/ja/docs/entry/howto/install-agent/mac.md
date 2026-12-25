@@ -2,7 +2,6 @@
 Title: macOSにmackerel-agentをインストールする
 Date: 2017-10-19T16:48:24+09:00
 URL: https://mackerel.io/ja/docs/entry/howto/install-agent/mac
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/8599973812309432945
 ---
 
 **macOSでのご利用は公式サポートの対象外です。**

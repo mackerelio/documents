@@ -2,7 +2,6 @@
 Title: ダウンタイムを設定する
 Date: 2019-07-16T13:00:00+09:00
 URL: https://mackerel.io/ja/docs/entry/howto/downtimes
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/26006613422755482
 ---
 
 ダウンタイム機能は、指定した期間、条件に一致するアラートの発生を抑制します。たとえば、サーバーの計画停止などによって発生してしまうアラートを抑制するのに役立ちます。

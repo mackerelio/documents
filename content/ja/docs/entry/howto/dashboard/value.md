@@ -2,7 +2,6 @@
 Title: 数値ウィジェットを利用する
 Date: 2018-10-31T15:18:47+09:00
 URL: https://mackerel.io/ja/docs/entry/howto/dashboard/value
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/10257846132662339692
 ---
 
 # 数値ウィジェットを利用する

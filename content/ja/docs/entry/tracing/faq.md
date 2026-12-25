@@ -2,7 +2,6 @@
 Title: トレース - よくある質問
 Date: 2025-03-13T15:53:52+09:00
 URL: https://mackerel.io/ja/docs/entry/tracing/faq
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/6802418398333956851
 ---
 
 ## インフラは安全ですか？

@@ -2,7 +2,6 @@
 Title: Mackerel APMの基本概念 ― トレース、スパン、データフロー
 Date: 2026-03-09T19:49:36+09:00
 URL: https://mackerel.io/ja/docs/entry/apm/concepts
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/17179246901348087757
 ---
 
 Mackerel APMを支える基本概念について説明します。OpenTelemetryの概要、トレースやスパンといった分散トレーシングの仕組み、トレースデータがMackerelに届くまでのデータフローを扱います。

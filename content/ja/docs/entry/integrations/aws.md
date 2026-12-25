@@ -2,7 +2,6 @@
 Title: AWSインテグレーション
 Date: 2016-04-21T18:08:24+09:00
 URL: https://mackerel.io/ja/docs/entry/integrations/aws
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/6653812171392306672
 ---
 
 **本機能はTrialプランとStandardプランのみの提供となります。**

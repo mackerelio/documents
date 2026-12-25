@@ -2,7 +2,6 @@
 Title: トレース
 Date: 2025-07-24T12:50:00+09:00
 URL: https://mackerel.io/ja/api-docs/entry/traces
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-api-jp.hatenablog.mackerel.io/atom/entry/6802418398526653045
 ---
 
 <ul class="internal-nav">

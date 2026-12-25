@@ -2,7 +2,6 @@
 Title: PHPのアプリケーションからMackerelにトレースを送信する
 Date: 2025-03-13T16:38:43+09:00
 URL: https://mackerel.io/ja/docs/entry/tracing/installations/php
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/6802418398333960649
 ---
 
 このページでは、PHPのアプリケーションからMackerelにトレースを送信する方法を解説します。

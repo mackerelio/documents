@@ -2,7 +2,6 @@
 Title: Slackにアラートを通知する
 Date: 2014-10-03T12:00:40+09:00
 URL: https://mackerel.io/ja/docs/entry/howto/alerts/slack
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/8454420450067077655
 ---
 
 [Slack](https://slack.com/)はリアルタイムコミュニケーションを加速させるチャットサービスです。

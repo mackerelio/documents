@@ -2,7 +2,6 @@
 Title: ホストにロールを割り当てる
 Date: 2014-04-30T17:02:07+09:00
 URL: https://mackerel.io/ja/docs/entry/howto/assign-roles-to-hosts
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/12921228815722988420
 ---
 
 ## ウェブから

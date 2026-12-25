@@ -2,7 +2,6 @@
 Title: mkr plugin installでプラグインをインストールする
 Date: 2017-10-25T15:13:26+09:00
 URL: https://mackerel.io/ja/docs/entry/advanced/install-plugin-by-mkr
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/8599973812311199657
 ---
 
 [mkr plugin installに対応したプラグインを作成する](https://mackerel.io/ja/docs/entry/advanced/make-plugin-corresponding-to-installer)のドキュメントの仕様を満たしたmackerelプラグイン及びcheckプラグインは、`mkr plugin install`コマンドでインストールできます。このコマンドは、コマンドを実行したOSやArchを考慮して対応する実行ファイルをGithub Releasesから取り出してくれるため、簡単にプラグインをインストールできます。

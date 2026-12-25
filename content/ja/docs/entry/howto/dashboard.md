@@ -2,7 +2,6 @@
 Title: カスタムダッシュボードを利用する
 Date: 2018-10-30T18:58:18+09:00
 URL: https://mackerel.io/ja/docs/entry/howto/dashboard
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/10257846132661894084
 ---
 
 # カスタムダッシュボードを利用する

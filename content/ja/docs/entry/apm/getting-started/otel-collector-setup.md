@@ -2,7 +2,6 @@
 Title: Mackerel APM導入ガイド ― Mackerel OpenTelemetryコレクターによる送信設定
 Date: 2026-09-11T11:01:12+09:00
 URL: https://mackerel.io/ja/docs/entry/apm/getting-started/otel-collector-setup
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/14945776032076293301
 ---
 
 [ゼロコード計装による最短データ取得](./zero-code-instrumentation)では、Mackerel OpenTelemetryコレクターをデフォルト設定で起動し、最初のトレースをMackerel APMに送信しました。環境変数 `MACKEREL_APIKEY` を設定するだけでデータが流れ始める手軽さを体験できたかと思います。

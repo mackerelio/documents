@@ -2,7 +2,6 @@
 Title: チェックプラグイン - check-mysql
 Date: 2022-04-26T11:53:19+09:00
 URL: https://mackerel.io/ja/docs/entry/plugins/check-mysql
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/13574176438086440922
 ---
 
 check-mysql は MySQL の監視を行うチェックプラグインです。使用するサブコマンドに応じた条件でチェック監視が可能です。

@@ -2,7 +2,6 @@
 Title: 招待
 Date: 2017-04-18T12:26:25+09:00
 URL: https://mackerel.io/ja/api-docs/entry/invitations
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-api-jp.hatenablog.mackerel.io/atom/entry/10328749687237775981
 ---
 
 <ul class="internal-nav">

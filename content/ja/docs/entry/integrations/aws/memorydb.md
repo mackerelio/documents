@@ -2,7 +2,6 @@
 Title: AWSインテグレーション - MemoryDB
 Date: 2026-11-06T15:23:24+09:00
 URL: https://mackerel.io/ja/docs/entry/integrations/aws/memorydb
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/14729835035334676294
 CustomPath: integrations/aws/memorydb
 ---
 

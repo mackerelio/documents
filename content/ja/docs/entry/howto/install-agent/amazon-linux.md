@@ -2,7 +2,6 @@
 Title: Amazon Linuxにmackerel-agentをインストールする
 Date: 2016-05-20T15:09:49+09:00
 URL: https://mackerel.io/ja/docs/entry/howto/install-agent/amazon-linux
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/6653812171397064073
 ---
 
 <h2>パッケージをインストールする</h2>

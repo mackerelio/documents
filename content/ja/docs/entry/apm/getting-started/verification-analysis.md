@@ -2,7 +2,6 @@
 Title: Mackerel APM導入ガイド ― 短期検証による可視化分析
 Date: 2026-09-11T11:01:24+09:00
 URL: https://mackerel.io/ja/docs/entry/apm/getting-started/verification-analysis
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/14945776032076293332
 ---
 
 [ゼロコード計装による最短データ取得](./zero-code-instrumentation)や[Mackerel OpenTelemetryコレクターによる送信設定](./otel-collector-setup)を通じて、トレースデータがMackerel APMに届くようになりました。画面にはリクエストの処理フローが表示され、スパンの階層構造が見え始めているはずです。

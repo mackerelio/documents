@@ -2,7 +2,6 @@
 Title: AWSインテグレーション - OpenSearch Service
 Date: 2019-01-18T18:00:00+09:00
 URL: https://mackerel.io/ja/docs/entry/integrations/aws/es
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/98012380832127355
 ---
 
 MackerelはAWSインテグレーションにて<a href="https://aws.amazon.com/jp/opensearch-service/" target="_blank">Amazon OpenSearch Service</a>のメトリック取得や監視に対応しています。

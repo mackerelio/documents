@@ -2,7 +2,6 @@
 Title: fluentdでサービスメトリックを投稿する
 Date: 2014-09-06T00:11:23+09:00
 URL: https://mackerel.io/ja/docs/entry/advanced/fluentd
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/12921228815732107307
 ---
 
 サービスメトリックは、特定のサーバとは直接紐付かないメトリックを可視化、監視するための仕組みです。例えば、あるウェブサービス全体のレスポンスタイムや、ステータスコードの分布を可視化し、レスポンスが遅くなったり、エラー率が上昇していないか確認できます。

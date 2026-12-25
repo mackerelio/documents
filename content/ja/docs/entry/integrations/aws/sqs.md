@@ -2,7 +2,6 @@
 Title: AWSインテグレーション - SQS
 Date: 2017-01-13T14:43:24+09:00
 URL: https://mackerel.io/ja/docs/entry/integrations/aws/sqs
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/10328749687206320840
 ---
 
 MackerelはAWSインテグレーションにて<a href="https://aws.amazon.com/sqs/" target="_blank">Amazon Simple Queue Service (SQS)</a>のメトリック取得や監視に対応しています。AWSインテグレーションで連携を行なった場合、課金対象として1キュー = 1マイクロホストと換算します。

@@ -2,7 +2,6 @@
 Title: メトリックプラグイン - mackerel-plugin-accesslog
 Date: 2022-12-15T18:00:15+09:00
 URL: https://mackerel.io/ja/docs/entry/plugins/mackerel-plugin-accesslog
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/4207112889945342597
 ---
 
 mackerel-plugin-accesslog は Web サーバーのアクセスログを毎分集計し、ステータスコード毎の件数などをメトリックとして監視できます。

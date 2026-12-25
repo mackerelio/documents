@@ -2,7 +2,6 @@
 Title: 用語集
 Date: 2014-04-30T16:13:25+09:00
 URL: https://mackerel.io/ja/docs/entry/glossary
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/12921228815722986178
 ---
 
 Mackerel で使用されている用語とその解説です。

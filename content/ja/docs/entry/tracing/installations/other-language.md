@@ -2,7 +2,6 @@
 Title: トレース - その他の言語にOpenTelemetryを導入する
 Date: 2025-03-13T16:41:22+09:00
 URL: https://mackerel.io/ja/docs/entry/tracing/installations/other-language
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/6802418398333960637
 ---
 
 MackerelはOpenTelemetryの仕組み (計装)を利用してデータを取得しています。

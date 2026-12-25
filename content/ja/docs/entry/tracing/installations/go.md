@@ -2,7 +2,6 @@
 Title: GoのアプリケーションからMackerelにトレースを送信する
 Date: 2025-03-13T16:34:45+09:00
 URL: https://mackerel.io/ja/docs/entry/tracing/installations/go
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/6802418398333960398
 ---
 
 このページでは、GoのアプリケーションからトレースをMackerelに送信する方法を解説します。

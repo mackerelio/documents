@@ -2,7 +2,6 @@
 Title: Hubotでチャットにアラートを通知する
 Date: 2014-09-06T00:12:16+09:00
 URL: https://mackerel.io/ja/docs/entry/advanced/hubot
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/12921228815732107358
 ---
 
 注）本ページで紹介している[hubot-mackerel-notifier][]は現在メンテナンスしておらず、**非推奨**です。

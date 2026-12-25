@@ -2,7 +2,6 @@
 Title: Google Cloudインテグレーション - Cloud SQL
 Date: 2020-09-10T12:00:00+09:00
 URL: https://mackerel.io/ja/docs/entry/integrations/gcp/cloudsql
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/26006613631816655
 ---
 
 MackerelはGoogle Cloudインテグレーションにて<a href="https://cloud.google.com/sql" target="_blank">Cloud SQL</a>のメトリック取得や監視に対応しています。

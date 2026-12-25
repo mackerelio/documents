@@ -2,7 +2,6 @@
 Title: グラフボードを利用する
 Date: 2017-08-15T11:13:00+09:00
 URL: https://mackerel.io/ja/docs/entry/howto/graphboard
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/8599973812289256430
 ---
 
 # グラフボードを利用する

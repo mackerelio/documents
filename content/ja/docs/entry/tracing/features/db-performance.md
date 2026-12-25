@@ -2,7 +2,6 @@
 Title: トレース - データベースのパフォーマンスを調査する
 Date: 2025-03-19T16:34:24+09:00
 URL: https://mackerel.io/ja/docs/entry/tracing/features/db-performance
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/6802418398337749793
 ---
 
 APMサービス画面のデータベースタブでは、アプリケーションのトレーススパンに含まれるデータベースクエリを一覧で確認できます。

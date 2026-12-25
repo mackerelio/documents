@@ -2,7 +2,6 @@
 Title: 他のユーザーをMackerelに招待する
 Date: 2014-05-01T12:24:20+09:00
 URL: https://mackerel.io/ja/docs/entry/howto/invite-others
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/12921228815723047837
 ---
 
 他のユーザーをMackerelに招待することで、同じホスト群を共同で管理できます。

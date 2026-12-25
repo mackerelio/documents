@@ -2,7 +2,6 @@
 Title: トレース - 送信したトレースを確認する
 Date: 2025-04-18T10:27:15+09:00
 URL: https://mackerel.io/ja/docs/entry/tracing/features/trace-list
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/6802418398351034325
 ---
 
 トレース一覧画面では、アプリケーション内のサービスごとに送信されたトレースを一覧で確認できます。

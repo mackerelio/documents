@@ -2,7 +2,6 @@
 Title: Mackerel API ドキュメント（v0）
 Date: 2016-02-12T19:22:41+09:00
 URL: https://mackerel.io/ja/api-docs/entry/index
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-api-jp.hatenablog.mackerel.io/atom/entry/6653586347157001270
 ---
 
 <div id="api-documents-entry">

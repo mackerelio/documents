@@ -2,7 +2,6 @@
 Title: アラート
 Date: 2016-03-22T10:43:30+09:00
 URL: https://mackerel.io/ja/api-docs/entry/alerts
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-api-jp.hatenablog.mackerel.io/atom/entry/10328537792368066225
 ---
 
 <ul class="internal-nav">

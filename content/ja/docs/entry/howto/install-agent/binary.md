@@ -2,7 +2,6 @@
 Title: バイナリファイルで直接mackerel-agentをインストールする
 Date: 2014-10-28T17:05:24+09:00
 URL: https://mackerel.io/ja/docs/entry/howto/install-agent/binary
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/8454420450070885461
 ---
 
 <h2 id="download">アーカイブをダウンロードする</h2>

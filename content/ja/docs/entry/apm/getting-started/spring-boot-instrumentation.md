@@ -2,7 +2,6 @@
 Title: Mackerel APM導入ガイド ― Spring Boot における OpenTelemetry 計装
 Date: 2026-09-11T11:02:12+09:00
 URL: https://mackerel.io/ja/docs/entry/apm/getting-started/spring-boot-instrumentation
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/14945776032076293560
 ---
 
 Spring Bootアプリケーションでは、**OpenTelemetry Spring Boot Starter**を依存関係に追加するだけでトレースの収集を始められます。Java Agentのようなバイトコード操作を行わないため、GraalVM Native Imageとの互換性があり、Spring Boot の Auto-Configuration の仕組みに沿った形で計装が統合されます。

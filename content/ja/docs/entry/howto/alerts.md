@@ -2,7 +2,6 @@
 Title: 監視・通知を設定する
 Date: 2014-09-02T16:07:16+09:00
 URL: https://mackerel.io/ja/docs/entry/howto/alerts
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/12921228815731865539
 ---
 
 Mackerelでは、登録しているホストを監視し、状況に応じてアラートを通知できます。

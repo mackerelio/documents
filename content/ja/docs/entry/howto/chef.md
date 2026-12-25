@@ -2,7 +2,6 @@
 Title: Chefによるセットアップ
 Date: 2014-09-02T16:08:57+09:00
 URL: https://mackerel.io/ja/docs/entry/howto/chef
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/12921228815731865586
 ---
 
 [https://github.com/mackerelio/cookbook-mackerel-agent:title] を利用するとmackerel-agentを簡単にセットアップできます。

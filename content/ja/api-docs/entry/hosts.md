@@ -2,7 +2,6 @@
 Title: ホスト
 Date: 2016-03-18T18:51:02+09:00
 URL: https://mackerel.io/ja/api-docs/entry/hosts
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-api-jp.hatenablog.mackerel.io/atom/entry/10328537792367523201
 ---
 
 <ul class="internal-nav">

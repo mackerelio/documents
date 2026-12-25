@@ -2,7 +2,6 @@
 Title: ミドルウェアのメトリック可視化に公式プラグイン集を使う
 Date: 2014-09-26T18:10:26+09:00
 URL: https://mackerel.io/ja/docs/entry/howto/mackerel-agent-plugins
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/8454420450066401130
 ---
 
 各種ミドルウェアに対応した公式のプラグインを利用して簡単にミドルウェアのメトリックを収集できます。動作確認環境は、`mackerel-agent`と同一ですので、[Mackerelの概説の動作環境](https://mackerel.io/ja/docs/entry/overview#support-environments)を参照してください。

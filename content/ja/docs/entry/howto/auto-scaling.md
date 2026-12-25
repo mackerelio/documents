@@ -2,7 +2,6 @@
 Title: オートスケーリング環境で使う
 Date: 2015-10-22T15:12:49+09:00
 URL: https://mackerel.io/ja/docs/entry/howto/auto-scaling
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/6653458415125235326
 ---
 
 このページでは、負荷に応じて自動的にサーバーを増減させるオートスケーリングが設定された環境で、Mackerelを便利に使うための方法を説明します。

@@ -2,7 +2,6 @@
 Title: チェックプラグイン - check-aws-cloudwatch-logs-insights
 Date: 2023-01-18T17:56:49+09:00
 URL: https://mackerel.io/ja/docs/entry/plugins/check-aws-cloudwatch-logs-insights
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/4207112889955367034
 ---
 
 check-aws-cloudwatch-logs-insights は CloudWatch Logs のログデータの監視を行うプラグインです。このプラグインを実行するには CloudWatch Logs Insights の API を利用するための設定が必要です。詳細は [認証と必要なポリシーについて](#policy) を参照してください。check-aws-cloudwatch-logs との使い分けについては [check-aws-cloudwatch-logs との違い](#difference) を参照してください。

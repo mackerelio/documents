@@ -2,7 +2,6 @@
 Title: AWSインテグレーション - Kinesis Data Streams
 Date: 2018-11-09T18:00:00+09:00
 URL: https://mackerel.io/ja/docs/entry/integrations/aws/kinesis
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/10257846132669009781
 ---
 
 MackerelはAWSインテグレーションにて<a href="https://aws.amazon.com/jp/kinesis/data-streams/" target="_blank">Amazon Kinesis Data Streams</a>のメトリック取得や監視に対応しています。

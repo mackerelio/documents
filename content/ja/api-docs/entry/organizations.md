@@ -2,7 +2,6 @@
 Title: オーガニゼーション
 Date: 2016-03-22T11:00:53+09:00
 URL: https://mackerel.io/ja/api-docs/entry/organizations
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-api-jp.hatenablog.mackerel.io/atom/entry/10328537792368067612
 ---
 
 <ul class="internal-nav">

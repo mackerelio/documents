@@ -2,7 +2,6 @@
 Title: サービスメトリック
 Date: 2016-03-22T10:33:51+09:00
 URL: https://mackerel.io/ja/api-docs/entry/service-metrics
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-api-jp.hatenablog.mackerel.io/atom/entry/10328537792368064365
 ---
 
 <ul class="internal-nav">

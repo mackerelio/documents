@@ -2,7 +2,6 @@
 Title: Mackerel APM導入ガイド ― Mackerel APM 本番導入チェックリスト
 Date: 2026-09-11T11:01:46+09:00
 URL: https://mackerel.io/ja/docs/entry/apm/getting-started/production-readiness-checklist
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/14945776032076293432
 ---
 
 このチェックリストは、Mackerel APM の検証・導入ガイドシリーズを通じて取り組んできた内容をまとめたものです。本番導入に進む前に、各項目の完了状況を確認してみてください。

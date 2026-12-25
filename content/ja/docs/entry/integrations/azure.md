@@ -2,7 +2,6 @@
 Title: Azureインテグレーション
 Date: 2017-05-15T12:16:43+09:00
 URL: https://mackerel.io/ja/docs/entry/integrations/azure
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/10328749687246501097
 ---
 
 Azureインテグレーションを用いるとAzureクラウド製品をMackerelのホストとして管理し、メトリックを監視できます。本機能はTrialプランとStandardプランのみの提供となります。

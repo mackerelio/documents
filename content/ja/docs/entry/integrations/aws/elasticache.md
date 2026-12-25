@@ -2,7 +2,6 @@
 Title: ' AWSインテグレーション - ElastiCache'
 Date: 2016-12-28T16:32:55+09:00
 URL: https://mackerel.io/ja/docs/entry/integrations/aws/elasticache
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/10328749687201753875
 ---
 
 MackerelはAWSインテグレーションにて<a href="https://aws.amazon.com/elasticache/" target="_blank">Amazon ElastiCache</a>のメトリック取得や監視に対応しています。

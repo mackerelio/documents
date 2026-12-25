@@ -2,7 +2,6 @@
 Title: Mackerel APM導入ガイド ― Python におけるゼロコード計装
 Date: 2026-09-11T11:02:18+09:00
 URL: https://mackerel.io/ja/docs/entry/apm/getting-started/python-zero-code-instrumentation
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/14945776032076293596
 ---
 
 Pythonでは、`opentelemetry-instrument` コマンド経由でアプリケーションを起動するだけで、コード変更なしにトレースの収集を始められます。Flask、Django、FastAPI、requestsなど主要なフレームワーク・ライブラリに対応しており、インストール済みのライブラリを自動検出して必要な計装ライブラリをまとめてインストールする仕組みも用意されています。

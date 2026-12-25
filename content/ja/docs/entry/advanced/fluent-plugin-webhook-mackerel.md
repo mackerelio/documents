@@ -2,7 +2,6 @@
 Title: fluent-plugin-webhook-mackerelを利用する
 Date: 2015-09-24T13:03:01+09:00
 URL: https://mackerel.io/ja/docs/entry/advanced/fluent-plugin-webhook-mackerel
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/6653458415122456637
 ---
 
 fluent-plugin-webhook-mackerelを利用することでMackerelからのイベントをfluentdで受けとることができます。アラートの状況を記録したり、アラートをトリガーとして何らかのアクションをおこないたい場合に便利です。

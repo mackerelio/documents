@@ -2,7 +2,6 @@
 Title: APM
 Date: 2025-11-04T00:00:00+09:00
 URL: https://mackerel.io/ja/api-docs/entry/apm
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-api-jp.hatenablog.mackerel.io/atom/entry/17179246901317393644
 ---
 
 <ul class="internal-nav">

@@ -2,7 +2,6 @@
 Title: グラフアノテーション
 Date: 2017-01-24T16:49:20+09:00
 URL: https://mackerel.io/ja/api-docs/entry/graph-annotations
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-api-jp.hatenablog.mackerel.io/atom/entry/10328749687209536556
 ---
 
 <ul class="internal-nav">

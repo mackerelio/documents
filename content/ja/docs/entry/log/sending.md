@@ -2,7 +2,6 @@
 Title: Mackerel にログを送信する
 Date: 2026-07-16T11:15:21+09:00
 URL: https://mackerel.io/ja/docs/entry/log/sending
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/14945776032054079012
 ---
 
 このヘルプでは、アプリケーションやミドルウェアのログを OpenTelemetry（OTel）経由で Mackerel に送信し、ログ画面に表示させるまでの手順を解説します。

@@ -2,7 +2,6 @@
 Title: Ubuntu / Debian にインストールする
 Date: 2014-10-28T17:06:51+09:00
 URL: https://mackerel.io/ja/docs/entry/howto/install-agent/deb
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/8454420450070885544
 ---
 
 <h2>パッケージをインストールする</h2>

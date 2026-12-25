@@ -2,7 +2,6 @@
 Title: Kubernetesにmackerel-container-agentをセットアップする
 Date: 2018-09-21T15:08:13+09:00
 URL: https://mackerel.io/ja/docs/entry/howto/install-agent/container/kubernetes
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/10257846132636177807
 ---
 
 Kubernetesにおけるmackerel-container-agentのセットアップ手順です。

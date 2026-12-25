@@ -2,7 +2,6 @@
 Title: トレース - OpenTelemetryとは
 Date: 2025-03-13T15:59:07+09:00
 URL: https://mackerel.io/ja/docs/entry/tracing/guide/what-is-opentelemetry
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/6802418398333959173
 ---
 
 このページではOpenTelemetryの概要について記載しています。

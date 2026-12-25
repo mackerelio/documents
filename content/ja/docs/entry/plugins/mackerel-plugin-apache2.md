@@ -2,7 +2,6 @@
 Title: メトリックプラグイン - mackerel-plugin-apache2
 Date: 2022-12-15T16:26:12+09:00
 URL: https://mackerel.io/ja/docs/entry/plugins/mackerel-plugin-apache2
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/4207112889945319738
 ---
 
 mackerel-plugin-apache2 は Apache2 に関する統計情報をメトリックとして監視するためのプラグインです。

@@ -2,7 +2,6 @@
 Title: チェックプラグイン - check-log
 Date: 2023-01-27T09:08:27+09:00
 URL: https://mackerel.io/ja/docs/entry/plugins/check-log
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/4207112889957873691
 ---
 
 check-logはアプリケーションやミドルウェアなどのサーバー上のログファイルの監視を行うプラグインです。

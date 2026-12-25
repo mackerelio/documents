@@ -2,7 +2,6 @@
 Title: アラートグループ設定
 Date: 2019-09-03T16:29:55+09:00
 URL: https://mackerel.io/ja/api-docs/entry/alert-group-settings
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-api-jp.hatenablog.mackerel.io/atom/entry/26006613418424326
 ---
 
 <ul class="internal-nav">

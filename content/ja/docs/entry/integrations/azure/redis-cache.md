@@ -2,7 +2,6 @@
 Title: Azureインテグレーション - Cache for Redis
 Date: 2017-06-29T16:42:19+09:00
 URL: https://mackerel.io/ja/docs/entry/integrations/azure/redis-cache
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/8599973812275094045
 ---
 
 MackerelはAzureインテグレーションにて<a href="https://azure.microsoft.com/ja-jp/services/cache/" target="_blank">Cache for Redis</a>のメトリック取得や監視に対応しています。Azureインテグレーションで連携をおこなった場合、課金対象として 1キャッシュ = 1マイクロホスト と換算します。またそれに加えて、取得されるメトリックの数に応じて、1マイクロホストあたりのメトリック数上限の超過による請求が行われる場合があります。

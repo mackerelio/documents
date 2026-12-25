@@ -2,7 +2,6 @@
 Title: Google Chatにアラートを通知する
 Date: 2026-11-13T16:42:25+09:00
 URL: https://mackerel.io/ja/docs/entry/howto/alerts/google-chat
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/14729835035337875589
 ---
 
 Mackerelでは、アラート通知を[Google Chat](https://chat.google.com/)のスペースに送信することができます。

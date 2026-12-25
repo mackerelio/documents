@@ -2,7 +2,6 @@
 Title: チェック監視項目を追加する
 Date: 2015-05-14T12:14:36+09:00
 URL: https://mackerel.io/ja/docs/entry/custom-checks
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/8454420450093836347
 ---
 
 チェック監視はチェックプラグインの実行結果を監視する機能です。エージェントはチェックプラグインを定期的に実行し、その結果を Mackerel に送信します。チェック監視項目は 1 つあたり 1 ホストメトリックとしてカウントされます。ホストメトリック監視やサービスメトリック監視との違いについては [メトリック監視とチェック監視の違い](#difference) を参照してください。

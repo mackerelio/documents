@@ -2,7 +2,6 @@
 Title: ホストメトリック
 Date: 2016-03-18T19:19:24+09:00
 URL: https://mackerel.io/ja/api-docs/entry/host-metrics
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-api-jp.hatenablog.mackerel.io/atom/entry/10328537792367525698
 ---
 
  <ul class="internal-nav">

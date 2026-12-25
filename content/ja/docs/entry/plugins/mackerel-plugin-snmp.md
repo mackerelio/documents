@@ -2,7 +2,6 @@
 Title: メトリックプラグイン - mackerel-plugin-snmp
 Date: 2022-11-21T18:10:43+09:00
 URL: https://mackerel.io/ja/docs/entry/plugins/mackerel-plugin-snmp
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/4207112889938595532
 ---
 
 mackerel-plugin-snmp はSNMPによりネットワーク機器から任意の数値のMIB情報を取得し、メトリックとして監視できます。

@@ -2,7 +2,6 @@
 Title: Mackerelをはじめる
 Date: 2014-05-01T12:46:18+09:00
 URL: https://mackerel.io/ja/docs/entry/getting-started
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/12921228815723048668
 ---
 
 Mackerel は、複数のサーバのリソース状況やサービスのパフォーマンスを可視化、監視するためのサービスです。

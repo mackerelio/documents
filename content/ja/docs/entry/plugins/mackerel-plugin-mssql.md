@@ -2,7 +2,6 @@
 Title: メトリックプラグイン - mackerel-plugin-mssql
 Date: 2023-04-07T11:05:31+09:00
 URL: https://mackerel.io/ja/docs/entry/plugins/mackerel-plugin-mssql
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/4207112889978758853
 ---
 
 mackerel-plugin-mssql は Microsoft SQL Server の情報をメトリックとして投稿するプラグインです。

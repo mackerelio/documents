@@ -2,7 +2,6 @@
 Title: チェックプラグイン - check-http
 Date: 2022-11-21T18:10:13+09:00
 URL: https://mackerel.io/ja/docs/entry/plugins/check-http
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/4207112889938595393
 ---
 
 check-http は任意のサーバーに対してHTTP接続による監視を行うプラグインです。

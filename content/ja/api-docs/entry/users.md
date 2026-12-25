@@ -2,7 +2,6 @@
 Title: ユーザー
 Date: 2016-03-22T10:48:29+09:00
 URL: https://mackerel.io/ja/api-docs/entry/users
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-api-jp.hatenablog.mackerel.io/atom/entry/10328537792368066650
 ---
 
 <ul class="internal-nav">

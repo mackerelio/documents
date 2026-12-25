@@ -2,7 +2,6 @@
 Title: チェックプラグイン - check-tcp
 Date: 2023-01-27T09:09:07+09:00
 URL: https://mackerel.io/ja/docs/entry/plugins/check-tcp
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/4207112889957873808
 ---
 
 check-tcp はTCPによるサーバーとの接続監視を行うプラグインです。

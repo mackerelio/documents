@@ -2,7 +2,6 @@
 Title: Google Cloudインテグレーション
 Date: 2020-09-15T12:00:00+09:00
 URL: https://mackerel.io/ja/docs/entry/integrations/gcp
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/26006613631816920
 ---
 
 Google Cloudインテグレーションを用いるとGoogle Cloud PlatformのサービスをMackerelのホストとして管理し、メトリックを監視できます。本機能はTrialプランとStandardプランのみの提供となります。

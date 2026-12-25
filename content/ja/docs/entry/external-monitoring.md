@@ -2,7 +2,6 @@
 Title: URL外形監視をおこなう
 Date: 2015-07-01T12:23:47+09:00
 URL: https://mackerel.io/ja/docs/entry/external-monitoring
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/8454420450099476443
 ---
 
 本機能ではhttpまたはhttpsに対しての監視を行います。

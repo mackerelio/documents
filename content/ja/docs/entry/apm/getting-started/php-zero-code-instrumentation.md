@@ -2,7 +2,6 @@
 Title: Mackerel APM導入ガイド ― PHPにおけるゼロコード計装
 Date: 2026-09-11T11:02:03+09:00
 URL: https://mackerel.io/ja/docs/entry/apm/getting-started/php-zero-code-instrumentation
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/14945776032076293495
 ---
 
 PHPでは、OpenTelemetry PHP拡張（ext-opentelemetry）と計装ライブラリを組み合わせることで、アプリケーションコードを変更せずにトレースの収集を始められます。Laravel、Symfony、CakePHP、Slim、PDO、cURLなど主要なフレームワーク・ライブラリに対応しています。

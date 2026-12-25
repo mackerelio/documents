@@ -2,7 +2,6 @@
 Title: フィルタリングとサンプリングによるログデータ量の最適化
 Date: 2026-07-16T11:15:57+09:00
 URL: https://mackerel.io/ja/docs/entry/log/filtering-sampling
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/14945776032054079159
 ---
 
 ログの送信データ量を抑えるための、**OpenTelemetryコレクター（以下、コレクター）**でのフィルタリングとサンプリングの設定方法を解説します。

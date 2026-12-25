@@ -2,7 +2,6 @@
 Title: Amazon ECSにmackerel-container-agentをセットアップする
 Date: 2018-09-21T11:05:16+09:00
 URL: https://mackerel.io/ja/docs/entry/howto/install-agent/container/ecs
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/10257846132636028033
 ---
 
 Amazon ECSにおけるmackerel-container-agentのセットアップ手順です。

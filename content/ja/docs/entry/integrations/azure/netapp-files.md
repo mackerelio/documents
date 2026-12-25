@@ -2,7 +2,6 @@
 Title: Azureインテグレーション - Azure NetApp Files
 Date: 2026-02-09T16:22:32+09:00
 URL: https://mackerel.io/ja/docs/entry/integrations/azure/netapp-files
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/17179246901352790648
 ---
 
 MackerelはAzureインテグレーションにて<a href="https://azure.microsoft.com/ja-jp/services/netapp/" target="_blank">Azure NetApp Files</a>のメトリック取得や監視に対応しています。課金対象として 1容量プール = 1マイクロホスト と換算します。またそれに加えて、取得されるメトリックの数に応じて、1マイクロホストあたりのメトリック数上限の超過による請求が行われる場合があります。

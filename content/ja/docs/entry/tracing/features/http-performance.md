@@ -2,7 +2,6 @@
 Title: トレース - HTTPサーバーのパフォーマンスを調査する
 Date: 2025-03-21T11:03:20+09:00
 URL: https://mackerel.io/ja/docs/entry/tracing/features/http-performance
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/6802418398338191359
 ---
 
 APMサービス画面のHTTPサーバータブでは、アプリケーションのトレーススパンに含まれるHTTPリクエストのパフォーマンスに関する統計情報を一覧で確認できます。

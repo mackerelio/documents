@@ -2,7 +2,6 @@
 Title: 登録されたホストを Mackerel の管理対象から外す
 Date: 2017-04-04T14:35:52+09:00
 URL: https://mackerel.io/ja/docs/entry/howto/host-retirement
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/10328749687234488816
 ---
 
 監視を行いたいサーバに[エージェントをインストール](https://mackerel.io/ja/docs/entry/howto/install-agent)したり、[AWSインテグレーション](https://mackerel.io/ja/docs/entry/integrations/aws)の設定を行うことで、そのサーバは Mackerel の管理対象ホストとして登録されます。

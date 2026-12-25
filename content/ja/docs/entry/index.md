@@ -2,7 +2,6 @@
 Title: ヘルプ
 Date: 2014-04-30T11:15:10+09:00
 URL: https://mackerel.io/ja/docs/entry/index
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/12921228815722966530
 ---
 
 <div id="help-top-entry">

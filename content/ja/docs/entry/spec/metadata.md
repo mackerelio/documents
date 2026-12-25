@@ -2,7 +2,6 @@
 Title: Mackerelに関するメタデータAPI
 Date: 2024-11-13T17:23:59+09:00
 URL: https://mackerel.io/ja/docs/entry/spec/metadata
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/6802418398303666150
 ---
 
 Mackerelに関する情報を提供するメタデータAPIについて解説します。

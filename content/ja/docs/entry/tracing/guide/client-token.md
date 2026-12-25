@@ -2,7 +2,6 @@
 Title: トレース - クライアントトークン
 Date: 2026-03-11T00:00:00+09:00
 URL: https://mackerel.io/ja/docs/entry/tracing/guide/client-token
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/17179246901365859428
 ---
 
 クライアントトークンは、ブラウザやモバイルアプリケーションなどのフロントエンドからトレースを投稿するための専用トークンです。

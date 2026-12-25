@@ -2,7 +2,6 @@
 Title: Mackerel APM導入ガイド ― ゼロコード計装による最短データ取得
 Date: 2026-09-11T11:01:03+09:00
 URL: https://mackerel.io/ja/docs/entry/apm/getting-started/zero-code-instrumentation
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/14945776032076293257
 ---
 
 「APMを導入したいけれども、アプリケーションのコードに手を入れるのは影響範囲が心配」「OpenTelemetryは聞いたことはあるが、何から始めればいいかわからない」と感じていませんか。

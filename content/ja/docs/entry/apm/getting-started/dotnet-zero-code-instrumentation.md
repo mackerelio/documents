@@ -2,7 +2,6 @@
 Title: Mackerel APM導入ガイド ― .NET におけるゼロコード計装
 Date: 2026-09-11T11:02:23+09:00
 URL: https://mackerel.io/ja/docs/entry/apm/getting-started/dotnet-zero-code-instrumentation
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/14945776032076293613
 ---
 
 .NETでは、CLRプロファイラーを利用したゼロコード計装が可能です。インストールスクリプトを実行し、環境変数を設定するだけで、アプリケーションコードを変更せずにトレースの収集を始められます。ASP.NET Core、HttpClient、SqlClient、Entity Frameworkなど主要なライブラリが自動的に計装されます。

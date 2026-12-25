@@ -2,7 +2,6 @@
 Title: APMの計装手法とデータ収集の仕組み
 Date: 2026-05-26T12:10:29+09:00
 URL: https://mackerel.io/ja/docs/entry/apm/architecture
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/17179246901355864299
 ---
 
 [APMの基本概念](https://mackerel.io/ja/docs/entry/apm/concepts)で説明したトレースをMackerelで可視化するには、アプリケーションに**計装（Instrumentation）** と呼ばれる仕組みを組み込む必要があります。計装の代表的な手法と実行環境ごとの考慮点、そしてテレメトリーデータの中継を担うOpenTelemetry Collectorの役割や配置パターンについて説明します。

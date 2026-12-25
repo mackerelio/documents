@@ -2,7 +2,6 @@
 Title: Microsoft Teamsにアラートを通知する
 Date: 2019-02-07T11:38:56+09:00
 URL: https://mackerel.io/ja/docs/entry/howto/alerts/microsoft-teams
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/98012380860278659
 ---
 
 [Microsoft Teams](https://teams.microsoft.com)は、Office 365 でチームワークを実現するためのハブです。

@@ -2,7 +2,6 @@
 Title: Azureインテグレーション - Azure Files
 Date: 2020-12-21T09:00:00+09:00
 URL: https://mackerel.io/ja/docs/entry/integrations/azure/azure-files
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/26006613681091351
 ---
 
 MackerelはAzureインテグレーションにて<a href="https://azure.microsoft.com/ja-jp/services/storage/files/" target="_blank">Azure Files</a>のメトリック取得や監視に対応しています。課金対象として 1 Files = 1マイクロホスト と換算します。またそれに加えて、取得されるメトリックの数に応じて、1マイクロホストあたりのメトリック数上限の超過による請求が行われる場合があります。

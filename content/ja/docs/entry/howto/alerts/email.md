@@ -2,7 +2,6 @@
 Title: メールにアラートを通知する
 Date: 2025-10-22T00:00:00+09:00
 URL: https://mackerel.io/ja/docs/entry/howto/alerts/email
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/6802888565297598937
 ---
 
 Mackerelからのアラート通知は、メールとして送ることができます。

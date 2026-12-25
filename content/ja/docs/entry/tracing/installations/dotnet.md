@@ -2,7 +2,6 @@
 Title: .NETのアプリケーションからMackerelにトレースを送信する
 Date: 2025-03-18T17:13:48+09:00
 URL: https://mackerel.io/ja/docs/entry/tracing/installations/dotnet
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/6802418398337498206
 ---
 
 このページでは、.NETのアプリケーションからMackerelにトレースを送信する方法を解説します。

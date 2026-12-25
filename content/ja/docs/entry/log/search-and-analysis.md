@@ -2,7 +2,6 @@
 Title: ログの検索・分析
 Date: 2026-07-15T17:05:08+09:00
 URL: https://mackerel.io/ja/docs/entry/log/search-and-analysis
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/14945776032054079071
 ---
 
 Mackerelのログ機能は、サービス単位でログを横断的に検索し、チームで検索ノウハウを共有できます。このヘルプでは、新しいログの検索画面での検索操作から検索結果の分析、検索条件の保存・共有までの一連の流れを説明します。

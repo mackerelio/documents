@@ -2,7 +2,6 @@
 Title: トレース - はじめに
 Date: 2025-03-13T15:49:46+09:00
 URL: https://mackerel.io/ja/docs/entry/tracing/guide/introduction
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/6802418398333958189
 ---
 
 [:contents]

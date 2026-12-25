@@ -2,7 +2,6 @@
 Title: 外部コラボレーターを管理する
 Date: 2024-08-02T14:00:00+09:00
 URL: https://mackerel.io/ja/docs/entry/advanced/saml-outside-collaborators
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/6802340630902356592
 ---
 
 **本機能の利用にはSAML認証を含むMackerel上位プランのご契約が必要です。**

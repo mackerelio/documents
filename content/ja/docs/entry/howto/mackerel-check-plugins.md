@@ -2,7 +2,6 @@
 Title: チェック監視に公式チェックプラグイン集を使う
 Date: 2015-11-05T11:49:37+09:00
 URL: https://mackerel.io/ja/docs/entry/howto/mackerel-check-plugins
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/6653458415126984680
 ---
 
 チェック監視に対応した公式のプラグインを利用して、プロセス監視やログ監視などのチェック監視を簡単に実現できます。

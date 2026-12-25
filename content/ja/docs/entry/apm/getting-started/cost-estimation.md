@@ -2,7 +2,6 @@
 Title: Mackerel APM導入ガイド ― コスト・データ量の見極め
 Date: 2026-09-11T11:01:30+09:00
 URL: https://mackerel.io/ja/docs/entry/apm/getting-started/cost-estimation
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/14945776032076293357
 ---
 
 APMの価値は[短期検証による可視化分析](./verification-analysis)で実感できました。パフォーマンスのボトルネックが一目でわかる、エラーの原因を素早く特定できる。APMがあれば運用が大きく変わることは理解できたはずです。

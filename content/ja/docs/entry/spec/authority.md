@@ -2,7 +2,6 @@
 Title: ユーザー権限
 Date: 2017-04-18T12:00:00+09:00
 URL: https://mackerel.io/ja/docs/entry/spec/authority
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/10328749687237769731
 ---
 
 Mackerelには強さの異なる4つの権限が存在します。権限の強い順に、オーナー、管理者、一般ユーザー、閲覧者です。

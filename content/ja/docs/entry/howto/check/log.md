@@ -2,7 +2,6 @@
 Title: ログ監視をおこなう
 Date: 2015-11-05T12:11:14+09:00
 URL: https://mackerel.io/ja/docs/entry/howto/check/log
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/6653458415126986600
 ---
 
 Mackerelでは公式チェックプラグインを利用することで、以下のようなログを監視できます。

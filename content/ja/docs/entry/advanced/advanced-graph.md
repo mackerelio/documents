@@ -2,7 +2,6 @@
 Title: カスタマイズしたグラフを表示する
 Date: 2015-12-24T18:50:38+09:00
 URL: https://mackerel.io/ja/docs/entry/advanced/advanced-graph
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/6653586347149722196
 ---
 
 拡張グラフパーマリンクのURLのクエリパラメータに簡単な式を書くことで、関数を使った柔軟なグラフを表示することが出来ます。([実験的機能](https://mackerel.io/ja/docs/entry/advanced/experimental-features))

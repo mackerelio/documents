@@ -2,7 +2,6 @@
 Title: AWSインテグレーション - RDS
 Date: 2016-12-28T12:44:42+09:00
 URL: https://mackerel.io/ja/docs/entry/integrations/aws/rds
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/10328749687201712775
 ---
 
 MackerelはAWSインテグレーションにて<a href="https://aws.amazon.com/rds/" target="_blank">Amazon Relational Database Service (RDS)</a>のメトリック取得や監視に対応しています。

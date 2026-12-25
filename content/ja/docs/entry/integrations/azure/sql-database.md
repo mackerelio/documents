@@ -2,7 +2,6 @@
 Title: Azureインテグレーション - SQL Database
 Date: 2017-05-18T16:26:16+09:00
 URL: https://mackerel.io/ja/docs/entry/integrations/azure/sql-database
-EditURL: https://blog.hatena.ne.jp/mackerelio/mackerelio-docs-ja.hatenablog.mackerel.io/atom/entry/10328749687248185094
 ---
 
 MackerelはAzureインテグレーションにて<a href="https://azure.microsoft.com/ja-jp/services/sql-database/" target="_blank">SQL Database</a>のメトリック取得や監視に対応しています。課金対象として 1インスタンス = 1マイクロホスト と換算します。
