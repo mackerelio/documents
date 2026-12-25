@@ -20,7 +20,7 @@ OpenTelemetryには多数のSDKがあり、多くの言語やフレームワー�
 
 
 
-また、OpenTelemtryのSDKは共通部分がかなり多いため、別の言語の計装方法を解説したページも参考になります。
+また、OpenTelemetryのSDKは共通部分がかなり多いため、別の言語の計装方法を解説したページも参考になります。
 
 例えば、以下のページです。
 
@@ -46,7 +46,7 @@ SDKの導入は以下のステップになります。
 
 ### 1. SDKの検索
 
-導入したい言語をOpenTelemtry公式のRegistryから検索します。
+導入したい言語をOpenTelemetry公式のRegistryから検索します。
 
 以下のページで`Language` を対象言語に、 `Type` を Instrumentation に設定すると対象言語のSDKが検索できます。
 
